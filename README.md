@@ -210,6 +210,7 @@ Best practices:
 - [anthropics/skills](https://github.com/anthropics/skills) - Official Anthropic skills and examples.
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - Cross-agent skill collections for Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [obra/superpowers](https://github.com/obra/superpowers) - Agent skill methodology and composable software-development workflows.
+- [The-Web-Scraping-Insider/awesome-web-scraping-skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - Curated list of Agent Skills for web scraping, crawling and browser automation.
 
 ## Contributing
 
